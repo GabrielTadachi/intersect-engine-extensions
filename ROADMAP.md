@@ -1,11 +1,19 @@
 # Roadmap
 
-- [x] Publish initial crafting action, mastery and gesture scoring source.
-- [ ] Add standalone build and automated tests.
-- [ ] Extract configurable world time and lunar calendar.
-- [ ] Extract temperature simulation and passive crafting stages.
-- [ ] Extract offline maturation and recipe book models.
-- [ ] Review economy components for reusable interfaces.
-- [ ] Document integration with client, server and editor.
+## Published source
 
-Items marked incomplete are planned, not released features.
+- Calendar and lunar phase calculation.
+- Crafting gesture scoring and mastery.
+- Thermal simulation, timed recipe steps and sky windows.
+- Recipe annotations and book payloads.
+- Standalone .NET 8 project, smoke-test harness and CI configuration.
+
+## Next steps
+
+- Verify CI results and resolve any build failures.
+- Extract persistent world clock and calendar recurrence rules.
+- Add offline maturation state and persistence interfaces.
+- Generalize economy and skill progression without game-specific currencies or IDs.
+- Add integration examples and comprehensive tests.
+
+Published source is not a claim of verified integration or public adoption.
